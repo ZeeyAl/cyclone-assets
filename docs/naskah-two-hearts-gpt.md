@@ -998,3 +998,103 @@ Jangan menjadikan twist sebagai alasan untuk menganggap semua kejadian sebelumny
 Inti TWO HEARTS:
 
 "Dunia itu mungkin tidak pernah ada. Tapi kenangan yang kita buat di dalamnya tetap menjadi bagian dari kita." 
+
+---
+
+# LAMPIRAN PELENGKAP — Cyclone (pemegang game), 2026-12-20
+
+Naskah di atas adalah naskah resmi. Lampiran ini melengkapi bagian yang
+belum tertulis agar bisa langsung dipasang ke game, tanpa mengubah twist,
+dialog, atau ending naskah utama.
+
+## A. Pilihan dialog konkret (tiap pemain memilih untuk hero-nya)
+Aturan: dua opsi, dua-duanya manis, tidak ada jawaban salah; pilihan mengubah
+respons/animasi kecil saja. Online: tiap pemain memilih sendiri, pilihan
+pasangan terlihat; solo: pemain memilih untuk hero aktif, pasangan memakai
+respons bawaan.
+
+1. Scene 0, sesudah bertabrakan:
+   - [Player 1]: "Di belakangku, aman." / "Bareng-bareng, ya?"
+   - [Player 2]: "Jangan sok jagoan." / "Bareng-bareng."
+2. Scene 3 dermaga:
+   - [Player 1]: "Duduk lebih lama?" / "Kamu mau cerita?"
+   - [Player 2]: "Sebentar lagi." / "Nanti. Mungkin."
+3. Scene 5 api unggun:
+   - [Player 1]: "Pegang tanganku." / "Duduk lebih dekat."
+   - [Player 2]: (menggenggam) / (bergeser mendekat) — animasi mengikuti.
+4. Scene 6 sesudah ditangkap:
+   - [Player 1]: "Sudah aman." / "Jangan jatuh lagi ya."
+   - [Player 2]: "Terima kasih." / "Aku memang sengaja." (bercanda)
+5. Scene 7 gerbang istana:
+   - Berdua: "Kita keluar bersama." / "Apa pun yang terjadi." — kelingking
+     bertaut pada kedua pilihan.
+
+## B. Boss Bab 1–3
+- Bab 1 Hutan Semi — Slime Raksasa Semi: lompat menimpa (bayangan penanda),
+  membelah jadi slime kecil di 50% HP, lemah terhadap serangan bersamaan dua
+  sisi. Dialog: [Player 1] "Itu slime atau bantal?" [Player 2] "Bantal yang
+  bisa membunuhmu. Fokus."
+- Bab 2 Pantai/Kuil — Penjaga Mercusuar: cangkang batu kebal; arahkan cermin
+  cahaya ke intinya untuk melumpuhkan, lalu serang. Dialog: [Player 2]
+  "Cahayanya. Dia takut cahaya." [Player 1] "Akhirnya giliranku bersinar."
+- Bab 3 Dungeon — Laba-laba Kristal: berjalan di langit-langit (gravitasi),
+  menjerat satu hero dengan jaring kristal; pasangan membebaskan lewat switch
+  gravitasi. Dialog: [Player 1] "Dia di atas!" [Player 2] "Di dungeon ini,
+  atas itu relatif."
+- Semua boss: HP bar, pola terbaca, checkpoint tepat sebelum arena, drop
+  equipment + gold, pecahan kristal sesudah boss (Bab 3 pecahan di altar
+  sesudah boss, sesuai naskah).
+
+## C. Empat musim ditegaskan
+- Pecahan 1 hijau = Musim Semi (Hutan Semi).
+- Pecahan 2 emas = Musim Panas (Pantai/Kuil).
+- Pecahan 3 oranye = Musim Gugur (Gua Kristal bernuansa gugur di mulut gua,
+  Dungeon Kuno dipenuhi daun oranye yang membeku di udara — detail misteri:
+  daun tidak pernah jatuh).
+- Pecahan 4 biru-putih = Musim Dingin (Istana, Sang Beku).
+Catatan: naskah menyebut pecahan biru di Gua; di game warnanya oranye gugur
+agar empat musim lengkap, dialog tidak berubah.
+
+## D. Kemampuan baru per bab (unlock)
+- Awal: jalan, lompat, serangan 3 combo, dash ([Player 1]), double jump
+  ([Player 2]), interaksi, potion.
+- Sesudah pecahan 1: glide ([Player 2]) + dash udara ([Player 1]).
+- Sesudah pecahan 2: skill elemen — Tebasan Mentari ([Player 1], menyalakan
+  obor/mencairkan es tipis) dan Hujan Bulan ([Player 2], proyektil air,
+  memadamkan api/membekukan air jadi pijakan).
+- Sesudah pecahan 3: meter Dua Hati — berdiri berdekatan mengisi meter;
+  penuh, tekan bersama: serangan gabungan matahari-bulan + heal kecil.
+- Bab 4: Dua Hati versi penuh dipakai membuka inti kristal di fase 2 boss.
+Scene unlock singkat: pecahan menyentuh tangan berdua, ikon kemampuan muncul
+ber-shimmer, satu baris dialog kagum, langsung bisa dicoba di ruangan aman.
+
+## E. Perpisahan ending (sisipan Scene 10, sebelum Raka menghilang)
+- Dewi: "Teh terakhir. Buat perjalanan pulang." (dua cangkir melayang jadi
+  cahaya)
+- Aluna: "Istana akan tetap terbuka. Kalau kalian ingat jalannya."
+- Sang Beku (suara jauh, lembut): "Terima kasih... sudah menyelesaikan
+  ceritanya." Es terakhir mencair jadi kelopak.
+Sesudah itu dialog Raka dan dialog terakhir berjalan seperti naskah utama.
+
+## F. Mode solo
+- Satu pemain mengendalikan dua hero bergantian (tombol switch); hero tidak
+  aktif mengikuti/berdiri aman, tidak bisa mati.
+- Dialog tetap dua suara; pilihan dialog hanya untuk hero aktif.
+- Skip scene langsung tanpa vote. Puzzle dua orang bisa diselesaikan dengan
+  switch + hero pasangan menahan pressure plate/lever (perintah "tahan di
+  sini").
+
+## G. Sistem RPG dihubungkan ke naskah
+- Prolog: quest pertama Tetua Raka "Basmi Slime Semi" (3 slime) sebagai
+  tutorial combat; toko desa (potion/equipment dasar) dan Tabib Dewi
+  (heal) disebut satu baris dialog masing-masing.
+- Level/XP, gold, equipment drop mengubah stat, inventaris, checkpoint,
+  save otomatis — tidak mengubah alur cerita.
+- Quest sampingan NPC pendek per bab, hadiah gold/potion, dialog memakai
+  gaya naskah utama.
+
+## H. Nada romantic
+Arah naskah GPT dipertahankan: persahabatan/kenangan yang perlahan jadi
+cinta, ditunjukkan lewat genggam tangan, kelingking, ditangkap saat jatuh,
+dan hati sparkle kecil — tanpa adegan mesra berlebihan. Judul resmi:
+TWO HEARTS — The Place We Imagined.
