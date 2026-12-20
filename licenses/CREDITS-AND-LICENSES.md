@@ -43,9 +43,26 @@ Sumber: https://lyaseek.itch.io/minifvillagers
 Aseprite. Lisensi tertulis di halaman pack: boleh dipakai sesuka hati,
 jangan dijual ulang, kredit tidak wajib tetapi dihargai.
 
+## BoldPixels — Yūki (@YukiPixels)
+
+Sumber: https://yukipixels.itch.io/boldpixels
+
+Font pixel 16px untuk judul, menu, dialog, dan nama hero. Lisensi
+CC BY-SA 4.0: gratis personal/komersial, kredit wajib
+"BoldPixels Font by Yūki (@YukiPixels)", versi modifikasi lisensi sama,
+font-nya sendiri tidak boleh dijual.
+
+## Monogram — datagoblin
+
+Sumber: https://datagoblin.itch.io/monogram
+
+Font monospace untuk angka HUD dan kode room. Lisensi CC0: bebas
+dipakai tanpa wajib kredit.
+
 ## Kredit dalam game
 
 Menu Kredit game wajib menyebut:
 
 - RottingPixels
 - LYASeeK (MiniFolks)
+- BoldPixels Font by Yūki (@YukiPixels)

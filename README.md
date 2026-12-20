@@ -24,6 +24,8 @@ Contoh: `https://raw.githubusercontent.com/ZeeyAl/cyclone-assets/main/tilesets/f
 - `characters/npc/minifolks/` — 10 NPC MiniFolks Villagers 32x32,
   versi `outline/`, `without-outline/`, dan sumber `aseprite/` (LYASeeK)
 - `enemies/` — slime, kelelawar mata satu, laba-laba 20x20 (RottingPixels)
+- `fonts/boldpixels/` — font utama 16px (judul/menu/dialog/nama), CC BY-SA 4.0
+- `fonts/monogram/` — font monospace HUD/angka/kode room, CC0
 - `previews/` — screenshot/promo asli pack + `contact-sheets/` hasil
   inspeksi grid frame
 - `docs/` — manifest aset terverifikasi (ukuran frame, baris animasi,
@@ -41,8 +43,13 @@ Contoh: `https://raw.githubusercontent.com/ZeeyAl/cyclone-assets/main/tilesets/f
 - **LYASeeK (MiniFolks - Villagers)** — https://lyaseek.itch.io/minifvillagers
   Boleh dipakai sesuka hati, **jangan dijual ulang**, kredit dihargai.
 
+- **BoldPixels Font by Yūki (@YukiPixels)** — https://yukipixels.itch.io/boldpixels
+  CC BY-SA 4.0, gratis personal/komersial, kredit wajib.
+- **Monogram by datagoblin** — https://datagoblin.itch.io/monogram
+  CC0, bebas tanpa wajib kredit.
+
 Detail di `licenses/CREDITS-AND-LICENSES.md`. Kredit dalam game wajib
-menyebut RottingPixels dan LYASeeK (MiniFolks).
+menyebut RottingPixels, LYASeeK (MiniFolks), dan BoldPixels Font by Yūki.
 
 ## Aturan pakai di game
 
