@@ -1,0 +1,52 @@
+# cyclone-assets
+
+Repo aset untuk **Cyclone: Empat Musim** (judul kerja), game 2D sandbox
+action RPG platformer ala genre Terraria — mining, bangun rumah, crafting,
+eksplorasi, lawan boss — yang dibuat di Google AI Studio (akun alalva817).
+Nama, aset, dan boss original; bukan afiliasi Terraria.
+
+Repo ini publik supaya game bisa memuat sprite langsung lewat raw URL:
+
+```
+https://raw.githubusercontent.com/ZeeyAl/cyclone-assets/main/<path>
+```
+
+Contoh: `https://raw.githubusercontent.com/ZeeyAl/cyclone-assets/main/tilesets/four-seasons/four-seasons-tileset.png`
+
+## Struktur
+
+- `tilesets/four-seasons/` — tileset 16x16 empat musim (RottingPixels)
+- `tilesets/castle/` — tileset 16x16 kastel/dungeon (RottingPixels)
+- `characters/hero/` — 2 hero tampak samping 16x32 (RottingPixels)
+- `characters/npc/minifolks/` — 10 NPC MiniFolks Villagers 32x32,
+  versi `outline/`, `without-outline/`, dan sumber `aseprite/` (LYASeeK)
+- `enemies/` — slime, kelelawar mata satu, laba-laba 20x20 (RottingPixels)
+- `previews/` — screenshot/promo asli pack + `contact-sheets/` hasil
+  inspeksi grid frame
+- `docs/` — manifest aset terverifikasi (ukuran frame, baris animasi,
+  skala render) dan desain + prompt AI Studio
+- `licenses/` — catatan lisensi dan kredit tiap pack
+
+## Kredit & lisensi
+
+- **RottingPixels** — https://rottingpixels.itch.io/
+  Four Seasons, Castle, 2D Platformer Characters, Enemy Characters.
+  Lisensi tertulis di halaman pack: boleh dipakai di proyek gratis maupun
+  komersial, boleh dimodifikasi, kredit dihargai.
+- **LYASeeK (MiniFolks - Villagers)** — https://lyaseek.itch.io/minifvillagers
+  Boleh dipakai sesuka hati, **jangan dijual ulang**, kredit dihargai.
+
+Detail di `licenses/CREDITS-AND-LICENSES.md`. Kredit dalam game wajib
+menyebut RottingPixels dan LYASeeK (MiniFolks).
+
+## Aturan pakai di game
+
+- Render pixel-perfect: `image-rendering: pixelated`, skala integer,
+  kamera dibulatkan, tanpa smoothing.
+- Skala saran: tile 16px di 3x, hero 16x32 di 3x, NPC 32x32 di 2x,
+  musuh 20x20 di 3x. Boss = musuh diperbesar integer 2x/3x.
+- MiniFolks tampak depan: NPC desa (dialog/quest/toko), bukan hero.
+- Hero tidak punya frame menyerang: serangan = frame condong + efek
+  tebasan alat/senjata digambar kode.
+- Jangan ganti nama/pindah path file yang sudah dipakai game tanpa
+  memperbarui referensi URL di proyek AI Studio.
