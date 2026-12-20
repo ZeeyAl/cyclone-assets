@@ -66,3 +66,6 @@ Menu Kredit game wajib menyebut:
 - RottingPixels
 - LYASeeK (MiniFolks)
 - BoldPixels Font by Yūki (@YukiPixels)
+
+- SFX CC0: "86 Free Game SFX" by Hiveona Games / Clatterkit (clatterkit.com), CC0 public domain, selected OGG in sfx-cc0/.
+- SFX in-game only (not redistributed in this repo): "Pixel SFX" by CrazyBurgerPacks, free personal/commercial, credit appreciated.
