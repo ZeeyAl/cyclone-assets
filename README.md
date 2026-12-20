@@ -1,6 +1,6 @@
 # cyclone-assets
 
-Repo aset untuk **Cyclone: Empat Musim** (judul kerja), game 2D action RPG
+Repo aset untuk **Two Hearts**, game 2D action RPG
 platformer — desa hub NPC/quest/toko, zona hutan/pantai/gua/kastel, boss
 per zona — yang dibuat di Google AI Studio (akun alalva817).
 
