@@ -15,6 +15,17 @@ Sumber: https://rottingpixels.itch.io/
   https://rottingpixels.itch.io/2d-platformer-characters-pack-16x32free
 - Enemy Characters Pack Spritesheet [20x20][FREE]
   https://rottingpixels.itch.io/enemy-characters-pack-free
+- Nature Platformer Tileset [16x16][FREE]
+  https://rottingpixels.itch.io/nature-platformer-tileset
+- Cave Platformer Tileset [16x16][FREE]
+  https://rottingpixels.itch.io/cave-platformer-tileset-16x16free
+- Temple Platformer Tileset [16x16][FREE]
+  https://rottingpixels.itch.io/temple-platformer
+- Dungeon Platformer Tileset [16x16][FREE]
+  https://rottingpixels.itch.io/platformer-dungeon-tileset
+
+Sci-Fi dan Mario-Like dari katalog yang sama sengaja tidak diunduh
+(di luar tema fantasi game ini).
 
 Lisensi tertulis di halaman tiap pack: asset pack ini boleh dipakai di
 proyek gratis maupun komersial, boleh dimodifikasi sesuai kebutuhan,

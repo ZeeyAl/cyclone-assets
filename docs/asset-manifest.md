@@ -56,3 +56,21 @@ pemain (dialog/quest/toko), bukan hero platformer tampak samping.
 Skala: tile 16px dirender 3x (48px), hero 16x32 dirender 3x (48x96),
 NPC 32x32 dirender 2x (64x64, karakter di dalamnya kecil), musuh 20x20
 dirender 3x (60x60). Semua skala integer, pixelated, tanpa smoothing.
+
+## tilesets/nature/nature-tileset.png — 112x176, tile 16x16, grid 7x11
+Tanah berumput + isian tanah, bata cokelat, pintu gua, tangga kayu,
+tanaman rambat, pohon, semak, air biru, papan kayu, potion warna-warni,
+permata. Cocok zona desa/hutan semi.
+
+## tilesets/cave/cave-tileset.png — 128x176, tile 16x16, grid 8x11
+Batu gua cokelat kemerahan (permukaan + isian + platform), dinding latar
+gelap, rantai, papan tanda, jamur warna-warni, permata, stalaktit.
+Cocok zona Gua Kristal.
+
+## tilesets/temple/temple-tileset.png — 160x128, tile 16x16, grid 10x8
+Balok pasir/oranye, isian pasir dan batu abu, permata, hati, peti emas,
+kunci emas, tali, potion. Cocok zona kuil/pantai dan hadiah peti.
+
+## tilesets/dungeon/dungeon-tileset.png — 96x160, tile 16x16, grid 6x10
+Bata ungu, platform emas, pilar ungu, duri kristal, rantai, lava.
+Cocok zona dungeon akhir sebelum kastel.

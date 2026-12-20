@@ -1,9 +1,8 @@
 # cyclone-assets
 
-Repo aset untuk **Cyclone: Empat Musim** (judul kerja), game 2D sandbox
-action RPG platformer ala genre Terraria — mining, bangun rumah, crafting,
-eksplorasi, lawan boss — yang dibuat di Google AI Studio (akun alalva817).
-Nama, aset, dan boss original; bukan afiliasi Terraria.
+Repo aset untuk **Cyclone: Empat Musim** (judul kerja), game 2D action RPG
+platformer — desa hub NPC/quest/toko, zona hutan/pantai/gua/kastel, boss
+per zona — yang dibuat di Google AI Studio (akun alalva817).
 
 Repo ini publik supaya game bisa memuat sprite langsung lewat raw URL:
 
@@ -16,7 +15,11 @@ Contoh: `https://raw.githubusercontent.com/ZeeyAl/cyclone-assets/main/tilesets/f
 ## Struktur
 
 - `tilesets/four-seasons/` — tileset 16x16 empat musim (RottingPixels)
-- `tilesets/castle/` — tileset 16x16 kastel/dungeon (RottingPixels)
+- `tilesets/castle/` — tileset 16x16 kastel (RottingPixels)
+- `tilesets/nature/` — tileset 16x16 alam/desa (RottingPixels)
+- `tilesets/cave/` — tileset 16x16 gua (RottingPixels)
+- `tilesets/temple/` — tileset 16x16 kuil (RottingPixels)
+- `tilesets/dungeon/` — tileset 16x16 dungeon ungu-emas (RottingPixels)
 - `characters/hero/` — 2 hero tampak samping 16x32 (RottingPixels)
 - `characters/npc/minifolks/` — 10 NPC MiniFolks Villagers 32x32,
   versi `outline/`, `without-outline/`, dan sumber `aseprite/` (LYASeeK)
@@ -30,7 +33,9 @@ Contoh: `https://raw.githubusercontent.com/ZeeyAl/cyclone-assets/main/tilesets/f
 ## Kredit & lisensi
 
 - **RottingPixels** — https://rottingpixels.itch.io/
-  Four Seasons, Castle, 2D Platformer Characters, Enemy Characters.
+  Four Seasons, Castle, Nature, Cave, Temple, Dungeon, 2D Platformer
+  Characters, Enemy Characters. (Sci-Fi dan Mario-Like tidak diambil:
+  di luar tema game.)
   Lisensi tertulis di halaman pack: boleh dipakai di proyek gratis maupun
   komersial, boleh dimodifikasi, kredit dihargai.
 - **LYASeeK (MiniFolks - Villagers)** — https://lyaseek.itch.io/minifvillagers
